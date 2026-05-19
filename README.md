@@ -205,4 +205,7 @@ app/
 │   └── WordPressApiException.php      # Typed exception with named constructors per error case
 └── Services/
     └── WordPressService.php           # WordPress REST API client using the Http facade
+├── Http/
+│   └── Controllers/
+│       └── WordPressController.php
 ```
